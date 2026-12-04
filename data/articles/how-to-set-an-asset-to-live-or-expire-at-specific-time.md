@@ -1,103 +1,156 @@
-# How to set an asset to Live or Expire at specific time
+# How to Set an Asset to Go Live or Expire at a Specific Time
 
-Article URL: https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-set-an-asset-to-Live-or-Expire-at-specific-time
+Article URL: https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time
 
 Article ID: 360042736794
 
 Locale: en-us
 
-Updated at: 2026-11-24T22:08:04Z
+Updated at: 2026-12-02T23:02:29Z
 
 ---
 
-- [When to Use Live and Expire](#WhentoUse)
-- [Setting Up Live and Expire](#SettingUp)
-- [Playlist and Schedule Behavior](#PlaylistandSchedule)
+### In this article, we'll show you how to make an asset start and stop playing on its own, at the times you choose.
 
-If your organization needs to set an asset to be shown on your screen at a specific date and time or for a period of time, the **Live** **and Expire** feature may be of interest to you.
+- [What You'll Need and How It Works](#WhatYoullNeed)
+- [Set an Asset to Live or Expire](#SetAnAssetToLiveOrExpire)
+- [How Live and Expire Assets Appear](#HowLiveAndExpireAssetsAppear)
+- [Playlist and Schedule Behavior](#PlaylistAndScheduleBehavior)
 
-When Live and Expire is set up on an asset, that asset will only be shown during the period of time defined as live. When it is out of the defined live period, the asset will be skipped during content playback. You can also set it to repeat as well. These assets can be pushed directly to your screens, or put in any Playlist or Schedule and they will behave the same.
-
-Let's get started.
-
----
-
-## <a name="WhentoUse"></a>**When to Use Live and Expire**
-
-Live and Expire are extremely useful for setting up promotions or content in advance, and time-gating that same content to go away after a certain period of time.
-
-There are numerous examples you can use, but the most simple and basic would be to set up a holiday promotion.
-
-Let's assume you want to define your business' Christmas season as December 1st through 25th. With Live and Expire, you can prepare Christmas-themed assets or promotional material well in advance, then schedule it to "go live" December 1st. Then you can schedule it to automatically expire December 25th. This fully automates the process and saves you or your team from having to remember to upload or delete these contents on these days.
+Live and Expire lets an asset start playing at a date and time you choose, stop playing at another, or play only during the times of a schedule.
 
 ---
 
-## <a name="SettingUp"></a>**Setting Up Live and Expire**
+<a name="WhatYoullNeed"></a>
 
-First, go to **Files/Assets** and create an asset. Then, hover over it to expose the **Three Dots** icon.
+## What You'll Need
 
-![](https://support.optisigns.com/hc/article_attachments/51713326610067)
+- An OptiSigns account on the [**Standard** plan or above](https://www.optisigns.com/pricing).
+- Permission to edit assets in the folder that holds them.
 
-Click this to get a series of menu options. Choose **Set Asset to Live/Expire**.
+---
 
-![](https://support.optisigns.com/hc/article_attachments/51713326616211)
+## How It Works
 
-You can also multi-select your assets and set the live/ expire. Select your assets, then click the **Set Live/Expire** button below.
-![](https://support.optisigns.com/hc/article_attachments/51713317750419)
+An asset with Live and Expire set plays only while it is live. Outside that window, your screens skip it and move on to the next item. This works the same whether you push the asset directly to a screen or add it to a playlist or schedule.
 
-Either way, the **Set Asset to Live/Expire** menu will pop up:
+For example, if your holiday season runs from December 1 to December 25, you can upload your holiday assets today, set them to go live on December 1 and set them to expire on December 25. Nobody on your team has to remember to add or remove the content on those days.
 
-![](https://support.optisigns.com/hc/article_attachments/51713317751571)
+---
 
-- **Type -** One time: You can set your asset to live / expire at one time
-- **Live Time -** Choose between Live Immediately or schedule when it goes live with Schedule.
-  - **Live Immediately** - The asset is immediately available and will display if already deployed within a schedule, playlist or directly assigned to a screen.
-  - **Schedule** - Set a date and time for the asset to be available for use within schedules or playlists. This will shift the UI
-- **Expire Time**
-  - **Non Expiring** - The asset is always available after going live and will continue to display if the asset is already deployed within an existing schedule, playlist or directly assigned to a screen.
-  - **Expire At** - Set a date and time for the asset to default to be unavailable after expiration. In order for future re-use, you must re-enter a new Live At date in the future.
-- **Timezone** - Set the appropriate time zone that relates to the asset status.
-- **Delete Option** - Checking the box will delete the asset after expiration.
+<a name="SetAnAssetToLiveOrExpire"></a>
 
-Once you've set these options, a **Reset** button will appear - hit this to **clear all** **Live/Expire settings.**
+## Set an Asset to Live or Expire
 
-If you've chosen **Schedule** as your type, you will have slightly different options:![](https://support.optisigns.com/hc/article_attachments/51713326622099)
+Go to **Files/Assets**, hover over the asset you want to set and click its three-dot menu. Choose **Set Asset to Live/Expire**.
 
-- **Type -** Schedule: You can set it live in the schedule
-- **Schedule -** Create the schedule for your asset live/ expire. It lets you create an event in your calendar.
-- **Timezone -** Set the appropriate time zone that relates to the asset status.
+![Asset card three-dot menu open with Set Asset to Live/Expire highlighted](https://support.optisigns.com/hc/article_attachments/58186801371539)
 
-Now, hit **Save**. Once the Live/Expire status setup is complete, the asset will indicate when it's scheduled to go live and if it was previously set to expire.
+To set several assets at once, check the box on each asset, then click **Set Live/Expire** in the action bar at the bottom of the page.
 
-![](https://support.optisigns.com/hc/article_attachments/51713317755027)
-
-![](https://support.optisigns.com/hc/article_attachments/51713317757587)
-
-These assets can be added to any Playlist or Schedule just as a normal asset would.
+![Files/Assets page with two asset cards ticked and the action bar below, Set Live/Expire highlighted](https://support.optisigns.com/hc/article_attachments/58186808443795)
 
 |  |
 | --- |
 | **NOTE** |
-| This asset status change does not immediately affect existing playlists or schedules where the asset has been previously been placed. |
+| **Set Live/Expire** is not available when your selection includes a folder or an app that can't expire. Flash Message and CAP Alert assets have their own **Expire Now** option in the three-dot menu instead. |
+
+Either way, the **Set Asset to Live / Expire** window opens. Pick how the asset should go live and expire with **Type**:
+
+- **One time** - The asset goes live and expires once, at the times you set.
+- **Schedule** - The asset is live only during the times of a schedule you choose, and can repeat.
+
+### One Time Settings
+
+![Set Asset to Live / Expire window with Type set to One time and Live At and Expire At chosen](https://support.optisigns.com/hc/article_attachments/58186808448403)
+
+- **Live Time** - When the asset starts playing.
+- **Live Immediately** - The asset is available right away and plays wherever it is already used.
+- **Live At** - Pick the date and time the asset goes live.
+- **Expire Time** - When the asset stops playing.
+- **Non Expiring** - The asset keeps playing after it goes live, with no end date.
+- **Expire At** - Pick the date and time the asset stops playing. To use it again later, set a new **Live At** time in the future.
+- **Time Zone** - The time zone the live and expire times are measured in.
+- **Automatically delete this asset after it expired** - Check this box to delete the asset from Files/Assets once it expires.
+
+Click **Save** when you are done. The expire time must be after the live time, and you need at least one of the two.
+
+### Schedule Settings
+
+When **Type** is **Schedule**, choose a schedule from the **Schedule** list. Click **New** in the list to create a new one; a schedule editor opens where you set the days and times the asset should be live. Once a schedule is selected, the pencil button next to it opens the same editor so you can change it.
+
+![Set Asset to Live / Expire window with Type set to Schedule and the schedule list open showing New](https://support.optisigns.com/hc/article_attachments/58186801378963)
+
+Choose the **Time Zone**, then click **Save**.
+
+While one of the schedule's time slots is active, the asset shows an **Expire in…** badge counting down to the end of that slot, and an **Expiring** label in playlists.
+
+|  |
+| --- |
+| **NOTE** |
+| If the schedule has no upcoming time slots, for example because you have not added any yet, the asset shows as **Expired** and counts in the playlist's expired-items banner. Add a future time slot to the schedule to fix it. |
+
+### Reset Live and Expire Settings
+
+To remove Live and Expire from an asset, open **Set Asset to Live/Expire** on it again and click **Reset**. The **Reset** button appears once the asset has settings saved, and always when you have several assets selected. Confirm with **Reset** in the window that follows.
+
+![Reset Live / Expire Settings confirmation over the Set Asset(s) to Live / Expire window, Reset highlighted](https://support.optisigns.com/hc/article_attachments/58186808462739)
 
 ---
 
-## <a name="PlaylistandSchedule"></a> **Playlist and Schedule Behavior**
+<a name="HowLiveAndExpireAssetsAppear"></a>
 
-When a Playlist or Schedule has expired assets, you'll see a banner at the top letting you know how many items are expired. Clicking this banner will provide a complete breakdown of these items, like so:
+## How Live and Expire Assets Appear
 
-**Playlist:**
+Once saved, the asset's card in Files/Assets can show a status badge in the bottom-left corner of its thumbnail. Hover over the badge to see the exact date and time.
 
-![](https://support.optisigns.com/hc/article_attachments/51713326630291)
+- **Live in…** - The asset has a **Live At** time that has not arrived yet, for example "Live in 2 days".
+- **Expire in…** - The asset is live and expires within the next 7 days, for example "Expire in 3 days". An asset that expires more than 7 days from now shows no badge until it is 7 days away.
+- **Live since…** - The asset is live and has no expire time.
+- **Expired…** - The expire time has passed, for example "Expired 6 months ago". This badge stays until you change or reset the settings, or delete the asset.
 
-**Schedule:**
+|  |
+| --- |
+| **NOTE** |
+| No badge does not mean the settings are missing. An asset that is live and expires more than 7 days from now shows no badge, but it still plays and expires at the times you set. To check an asset's settings, open **Set Asset to Live/Expire** on it. |
 
-![](https://support.optisigns.com/hc/article_attachments/51713326632979)
+Every asset with Live and Expire settings also gets the **[Live & Expire]** tag, however far away its dates are. Click the tag in the Files/Assets sidebar to see all of these assets at once. The tag is removed when you reset the settings.
 
-This provides:
+![Asset card in Files/Assets with an Expired status badge highlighted in its bottom-left corner](https://support.optisigns.com/hc/article_attachments/58186801382035)
 
-- The asset's location in the playlist (item position) or schedule (event date)
-- Type of asset (video, image, app, playlist, etc.)
-- The ability to delete the item from the Playlist or Schedule to keep it clean easily.
+You can add these assets to any playlist or schedule, just like any other asset. Inside a playlist, each of these items shows a short label instead: **Scheduled** before it goes live, **Expiring** in the last 7 days before it expires, and **Expired** after that. Hover over the label to see the exact date.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+---
+
+<a name="PlaylistAndScheduleBehavior"></a>
+
+## Playlist and Schedule Behavior
+
+When a playlist or schedule holds expired assets, a banner at the top of it shows how many, for example "3 expired items in this playlist". Items that have not gone live yet are not counted. The banner stays until the expired items are removed or their settings are changed. Click the banner to see the full list.
+
+![Playlist with the "1 expired item in this playlist" banner highlighted above an Expired asset](https://support.optisigns.com/hc/article_attachments/58186808468371)
+
+The list shows each expired item's title, its type and where it sits:
+
+- **Playlists** - The date it expired and its position in the playlist.
+- **Schedules** - The date of the event that uses it.
+
+![Expired items in this playlist window listing the item title, type, expiry date and position](https://support.optisigns.com/hc/article_attachments/58186801387283)
+
+Click the trash icon next to an item to remove it from the playlist or schedule and keep it tidy. To remove every expired item at once, click **Delete All**, then confirm with **Delete All** in the window that follows.
+
+---
+
+## Contact Support
+
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Live and Expire.
+
+---
+
+## Related Articles
+
+- [Assign Default Content for Schedules](https://support.optisigns.com/hc/en-us/articles/360040943374)
+- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
+- [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](https://support.optisigns.com/hc/en-us/articles/28598173096723)
+- [How to Control and Schedule Playlist Items](https://support.optisigns.com/hc/en-us/articles/20062273670163)
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843)

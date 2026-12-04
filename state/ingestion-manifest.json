@@ -12,7 +12,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtouseyoutubewithoptisign-yroqugi6kz6j",
       "content_sha256": "a9c017ed0ae2b277e0e96374882e3ffe41b9204114bbfd57a31144ebfd06b1f6",
       "confirmed_at": "2026-11-26T09:42:56Z",
-      "last_verified_at": "2026-12-02T22:49:45Z"
+      "last_verified_at": "2026-12-04T02:04:59Z"
     },
     "25607930101907": {
       "article_id": "25607930101907",
@@ -168,7 +168,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethedropboxappmd-6n1zuyfg67hn",
       "content_sha256": "20da0389367ce7fce952759f9c4b3be135e8969abe2f90e1290d35dfc38e6b81",
       "confirmed_at": "2026-12-01T17:29:51Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
     },
     "4408946045715": {
       "article_id": "4408946045715",
@@ -194,7 +194,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtodisplaymicrosoftteamsc-9mjmhuszt3u6",
       "content_sha256": "f61553ddd8807204867aced4650de476d13b6e9f26a26da9717883eec3e0891b",
       "confirmed_at": "2026-11-26T09:40:56Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "27356288211859": {
       "article_id": "27356288211859",
@@ -311,7 +311,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousetheonedriveappmd-4bcyhz154l4b",
       "content_sha256": "55186ec5f4de99f22b8f8c4f4abf16834b88744cf0eaac9afdd6c9715d19e8e0",
       "confirmed_at": "2026-12-01T17:29:44Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
     },
     "4414355658899": {
       "article_id": "4414355658899",
@@ -503,9 +503,9 @@
       "display_name": "how-to-create-use-playlists.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocreateuseplaylistsmd-hj2mx1dygadl",
-      "content_sha256": "d1febab0d828baf9561ea533ae8248060594489feb795fc46f505ad44a1320ca",
-      "confirmed_at": "2026-11-26T09:40:30Z",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocreateuseplaylistsmd-s0s793nnrxc2",
+      "content_sha256": "91900638b64c970bff4ae57723b5a60cb685f1ed5fbcffdadf2bde140e4e6796",
+      "confirmed_at": "2026-12-04T02:04:21Z",
       "last_verified_at": "2026-12-02T22:49:43Z"
     },
     "360043621953": {
@@ -558,7 +558,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtodisplayasmartsheetrepo-tpenp6g8qp9q",
       "content_sha256": "1aabb8c4a74906646a418db6480112d7d580b40b27563c6f88fb3ae216a0db8e",
       "confirmed_at": "2026-11-26T09:41:29Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:59Z"
     },
     "360037416494": {
       "article_id": "360037416494",
@@ -870,7 +870,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtodisplaydatadogdashboar-34zqjes5aycb",
       "content_sha256": "189c45482fe350ead11e5b5115e75fdf744b58842a5311974af8f868b90b92f7",
       "confirmed_at": "2026-12-01T17:29:37Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
     },
     "360037391854": {
       "article_id": "360037391854",
@@ -948,7 +948,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/advancedenforcessologinfory-fox8hoqz8sus",
       "content_sha256": "9eca534d96c40cbc3cd2208fc3a9c86ed9d1838c431c964ca3cf1524393a30b9",
       "confirmed_at": "2026-11-26T09:39:50Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
     },
     "360038992973": {
       "article_id": "360038992973",
@@ -1095,15 +1095,15 @@
     },
     "1500012522362": {
       "article_id": "1500012522362",
-      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App",
-      "title": "How to use the Web Scripting App",
+      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
+      "title": "How to Use the Web Scripting App",
       "markdown_path": "data/articles/how-to-use-the-web-scripting-app.md",
       "display_name": "how-to-use-the-web-scripting-app.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethewebscriptingappm-mi6kmz71vn39",
-      "content_sha256": "c972b04c9e7d47c030972bd8ddab8b2568d2c0f82d4ba52bc589b5d1c3a78cb2",
-      "confirmed_at": "2026-10-28T06:55:06Z",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethewebscriptingappm-5ixipjfg39az",
+      "content_sha256": "5400c5f5ffbdf6b027126cbca02387b1681bd71939451ecc71ae0d515e707410",
+      "confirmed_at": "2026-12-04T02:04:07Z",
       "last_verified_at": "2026-11-02T07:45:39Z"
     },
     "360060284174": {
@@ -1374,9 +1374,9 @@
       "display_name": "whitelist-optisigns-ip-addresses-ports.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-y9ribflrjblf",
-      "content_sha256": "0781ab39df4ff113a2e71a3107c52e802c36499a34db6f5f15fa36d6f2e71867",
-      "confirmed_at": "2026-10-31T07:05:14Z",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-3cok16om5s0u",
+      "content_sha256": "4c703426fcc63ec72cc0f58e7dac7a90df3baff996e48c8b629178d14163e9a3",
+      "confirmed_at": "2026-12-04T02:04:43Z",
       "last_verified_at": "2026-11-16T08:03:38Z"
     },
     "28424138317971": {
@@ -1400,9 +1400,9 @@
       "display_name": "how-to-contact-optisigns-support.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocontactoptisignssuppor-t1uniq0nl0mg",
-      "content_sha256": "ff73429832b735ee20767b329c4321743d9893e0473ffff73217e1c0dd2655e7",
-      "confirmed_at": "2026-12-02T22:49:41Z",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocontactoptisignssuppor-44zwu484kg2p",
+      "content_sha256": "4caa810be089e70cac3fe9b162c23798481d9e2c25ae94444b753aaf1825b3d0",
+      "confirmed_at": "2026-12-04T02:04:49Z",
       "last_verified_at": "2026-11-17T09:19:25Z"
     },
     "9169378546195": {
@@ -1520,7 +1520,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtochangeyourbillinginfor-ya15kdok7tsa",
       "content_sha256": "d517891f9c7de85dfa808cc4736a42c81e6ea8f8fbe5612bb505611b9390fbc3",
       "confirmed_at": "2026-11-26T09:39:44Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
     },
     "4407386819731": {
       "article_id": "4407386819731",
@@ -1595,9 +1595,9 @@
       "display_name": "optisigns-getting-started-guide.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/optisignsgettingstartedguid-pepdjb94faoq",
-      "content_sha256": "aa0cf750968fa0888f1bae1652b2ee11f0044424ca89c045868490c16a9f4d06",
-      "confirmed_at": "2026-11-13T08:08:18Z",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/optisignsgettingstartedguid-zrjfj1ygmzxj",
+      "content_sha256": "2f1b65544cb91b733ef7781cf02df76cf678d1740281692aae6f70c15dca8141",
+      "confirmed_at": "2026-12-04T02:04:14Z",
       "last_verified_at": "2026-11-24T11:06:28Z"
     },
     "360016247974": {
@@ -1810,15 +1810,15 @@
     },
     "360042736794": {
       "article_id": "360042736794",
-      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-set-an-asset-to-Live-or-Expire-at-specific-time",
-      "title": "How to set an asset to Live or Expire at specific time",
+      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+      "title": "How to Set an Asset to Go Live or Expire at a Specific Time",
       "markdown_path": "data/articles/how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
       "display_name": "how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtosetanassettoliveorexpi-i7sf6qjzzi33",
-      "content_sha256": "9290522d9b4275367c5dab7c87e15e5b58005b2fed2319a462e98fe86af4b527",
-      "confirmed_at": "2026-11-25T09:55:09Z"
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtosetanassettoliveorexpi-ssgyvz9kw1ih",
+      "content_sha256": "a9d6d353dfab0415a294e326b6f9876467e5ebf5911b821f7f771e5e367dddae",
+      "confirmed_at": "2026-12-04T02:04:57Z"
     },
     "4407128433299": {
       "article_id": "4407128433299",
@@ -1831,7 +1831,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/samlintegrationstrategiesbe-421snq4jm2pq",
       "content_sha256": "a98b765a655968e6b1600b2b104eef79f5b9d1e6a76b226446b8b838d735e746",
       "confirmed_at": "2026-11-26T09:39:57Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "4407252213395": {
       "article_id": "4407252213395",
@@ -1844,7 +1844,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtosetupsaml20withoptisig-jziafsgvpd4t",
       "content_sha256": "a4b02f4b5914f1231fc4bca92ac9e3099696d86afa41c58863ab8ac805d9ab1a",
       "confirmed_at": "2026-11-26T09:40:04Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "4407493404307": {
       "article_id": "4407493404307",
@@ -1857,7 +1857,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtosetupsaml20withoptisig-z0iittfgo9bp",
       "content_sha256": "a6737a6ea3ba367c3283a2c05ce4f23a67c6a497cda2fb2b3c330473e5eb8e98",
       "confirmed_at": "2026-11-26T09:40:10Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "4404590815635": {
       "article_id": "4404590815635",
@@ -1870,7 +1870,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtosetupsaml20withoptisig-vyfiv7f91fbw",
       "content_sha256": "f3a46300ce75b8fd7e7a39eb40d5544be6e2065fff78d9a32e4ffcf92d1864a4",
       "confirmed_at": "2026-11-26T09:40:17Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "35337746613139": {
       "article_id": "35337746613139",
@@ -1883,7 +1883,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocreatecustomnewsfeedsw-famvlhlowfti",
       "content_sha256": "162c4f9055d74bc471d848873c1ac42264771ca719b133494f5369e725d80bf7",
       "confirmed_at": "2026-11-26T09:40:24Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "1500005467601": {
       "article_id": "1500005467601",
@@ -1896,7 +1896,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/cleaninstallofoptisignsplay-s99vt9n3pswj",
       "content_sha256": "81b79e580745898d636f75102306af39e77f3f889a244c5e5753dbe58dd6d7d5",
       "confirmed_at": "2026-11-26T09:40:37Z",
-      "last_verified_at": "2026-12-02T22:49:43Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "360039264133": {
       "article_id": "360039264133",
@@ -1909,7 +1909,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtocreateanduseqrcodecall-ncwewwxmmo3e",
       "content_sha256": "24e969a8fb6a1e5d14c9b7cb46601d4b7d59f085d59c9ccb69c83f94101de9a9",
       "confirmed_at": "2026-11-26T09:40:43Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "1500006130902": {
       "article_id": "1500006130902",
@@ -1922,7 +1922,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethelivetvwithadsapp-58e1ze2j3qzd",
       "content_sha256": "e2097b4b00d54559207a897de2426fc957b33df8486987066920da09fb9b9b4a",
       "confirmed_at": "2026-11-26T09:40:49Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "4409673381011": {
       "article_id": "4409673381011",
@@ -1935,7 +1935,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousetheemergencyfeedapp-9s4v608jg3rb",
       "content_sha256": "30559a2dc3b437daff07ec99d7a56753d8b3e9c335cf82cbd3560eb1aa71675a",
       "confirmed_at": "2026-11-26T09:41:02Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:58Z"
     },
     "6604468198291": {
       "article_id": "6604468198291",
@@ -1948,7 +1948,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethecapalertappmd-6q7vm443rhn3",
       "content_sha256": "cc9ac086e755549d3ff889635817b4975a7598cac56bf5c409890071e7d8eb94",
       "confirmed_at": "2026-11-26T09:41:09Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:59Z"
     },
     "19171222981523": {
       "article_id": "19171222981523",
@@ -1961,7 +1961,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethevivaengageappfor-gs7a1i0i2xf5",
       "content_sha256": "0e131d68979bb1df5b44194f9b09b328239dc6f2388fc158b480345829f41483",
       "confirmed_at": "2026-11-26T09:41:16Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:59Z"
     },
     "1500001985341": {
       "article_id": "1500001985341",
@@ -1974,7 +1974,7 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethelocalfolderappin-mbk2sg5ftd8a",
       "content_sha256": "0571da8e317844f521013f851fe164d0be900db6a03c3fc87da2631a667f6424",
       "confirmed_at": "2026-11-26T09:41:22Z",
-      "last_verified_at": "2026-12-02T22:49:44Z"
+      "last_verified_at": "2026-12-04T02:04:59Z"
     },
     "4416542923667": {
       "article_id": "4416542923667",
@@ -2088,9 +2088,9 @@
       "display_name": "how-to-use-the-25live-app.md",
       "upload_status": "active",
       "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethe25liveappmd-rui0p4d48ep4",
-      "content_sha256": "5a29059e0fee3688f1bdb80eaa0b6262ac9319211240f22f4b3387b8d5c9793d",
-      "confirmed_at": "2026-12-02T22:49:34Z"
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousethe25liveappmd-vhjynbjtdqs0",
+      "content_sha256": "34d5e894d6aa0461d32e4141d9c67e7d911298d038e2fd445d9bec56a627e7ae",
+      "confirmed_at": "2026-12-04T02:04:29Z"
     },
     "57946980891027": {
       "article_id": "57946980891027",
@@ -2103,8 +2103,32 @@
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/optisignsmeetingviewerforzo-4604yiflom0n",
       "content_sha256": "92cd31f0c8bb3c2efa7784710b8dc1b4e0b44d93009f5940fffcdc26c894bfb5",
       "confirmed_at": "2026-12-01T17:30:04Z",
-      "last_verified_at": "2026-12-02T22:49:42Z"
+      "last_verified_at": "2026-12-04T02:04:57Z"
+    },
+    "360016981853": {
+      "article_id": "360016981853",
+      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
+      "title": "Creating and Using Schedules with OptiSigns",
+      "markdown_path": "data/articles/creating-and-using-schedules-with-optisigns.md",
+      "display_name": "creating-and-using-schedules-with-optisigns.md",
+      "upload_status": "active",
+      "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/creatingandusingscheduleswi-yujs92k1ltmd",
+      "content_sha256": "3a28dfb81888b5daa0246456896202ff85b9daf786c9ef190f3581f5400390f3",
+      "confirmed_at": "2026-12-04T02:04:01Z"
+    },
+    "16364134190355": {
+      "article_id": "16364134190355",
+      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
+      "title": "How to use Streaming App with OptiSigns",
+      "markdown_path": "data/articles/how-to-use-streaming-app-with-optisigns.md",
+      "display_name": "how-to-use-streaming-app-with-optisigns.md",
+      "upload_status": "active",
+      "store_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtousestreamingappwithopt-rv9k0xzwgz8l",
+      "content_sha256": "19c981b966a2eaf092c48884e9b7ca2b119289f2b0611848c49ee66929f39800",
+      "confirmed_at": "2026-12-04T02:04:35Z"
     }
   },
-  "updated_at": "2026-12-02T22:49:45Z"
+  "updated_at": "2026-12-04T02:04:59Z"
 }

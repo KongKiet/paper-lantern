@@ -1,219 +1,218 @@
-# How to use the Web Scripting App
+# How to Use the Web Scripting App
 
-Article URL: https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App
+Article URL: https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App
 
 Article ID: 1500012522362
 
 Locale: en-us
 
-Updated at: 2026-10-27T17:25:27Z
+Updated at: 2026-12-03T20:41:16Z
 
 ---
 
-### Web Scripting is an advanced feature for OptiSigns' Pro Plus subscribers or higher, enabling users to automate website navigation and form entries without any coding. This guide will walk you through recording your script, creating Web Scripting assets in OptiSigns, and using them securely on your screens.
+### In this article, we'll show you how to record a login script and use it to show sign-in protected web pages on your screens.
 
-**In this article**
+- [What You'll Need and How It Works](#WhatYoullNeed)
+- [Record Your Script](#RecordYourScript)
+- [Create a Web Scripting Asset](#CreateAWebScriptingAsset)
+- [Show It on Your Screens](#ShowItOnYourScreens)
+- [How Your Script Is Protected](#HowYourScriptIsProtected)
+- [Troubleshooting and Frequently Asked Questions](#Troubleshooting)
 
-- [What is Web Scripting?](#What)
-- [Record Your Script (no 2FA)](#Record)
-- [Record Your Script (2FA Enabled)](#2FA)
-- [Create Web Scripting Asset in OptiSigns](#Create)
-- [Using It on Your Screens](#Using)
-- [Web Scripting Security Features](#SecurityFeatures)
+The Web Scripting app signs in to a website for your screens and opens the page you want to show, with no coding.
 
 ---
 
-<a name="What"></a>
+<a name="WhatYoullNeed"></a>
 
-## What is Web Scripting?
+## What You'll Need
 
-Web Scripting is a feature that allows users to automate navigation and form entry on websites without any coding. This tool records user actions, such as entering usernames and passwords, navigating to specific pages, handling pop-ups, running your own JavaScript and more on a website, and then encrypts the recorded script for secure execution on designated devices.
-
-OptiSigns encrypts all the scripts and your password entered with our own private keys.
-
-- This will ensure your data/password is safe as soon as it left your browsers and only get decrypted at device level before the fields are entered.
-
-We also provide Zero Knowledge encryption method so that you can protect your script with your own Master Password. *You can read more at the end of this article.*
-
-If your dashboard requires login with the 2FA, OptiSigns supports 2FA in the Web Scripting app, as well.
-
-**Let's jump in and get started!**
+- An OptiSigns account on the [**Pro Plus Plan** or higher](https://www.optisigns.com/pricing).
+- The Chrome browser on your computer, to record your script with the Burp Suite recorder extension.
+- The username and password for the website you want to show. If the site uses two-factor authentication (2FA), you'll also need access to its authenticator setup.
 
 |  |
 | --- |
 | **NOTE** |
-| Web Scripting is not supported on:   - Samsung SSSP smart TVs - LG WebOS smart TVs - Apple TV devices |
+| Web Scripting is not supported on Samsung SSSP smart TVs, LG webOS smart TVs or Apple TV devices. |
 
 ---
 
-## <a name="Record"></a> **Record Your Script**
+## How It Works
 
-In this article, we will show you how to use a tool called Burp Suite Navigation Recorder. You can use other tools if that can generate similar scripts that works too. We recommend Burp Suite because it's a reputable tool used by many companies, including the Fortune 500.
+You record yourself signing in to the website once, using a free browser extension. The recording is your script. You paste it into a Web Scripting asset in OptiSigns, and your screens replay it to sign in and open the right page every time the asset plays.
 
-**1. You need to install Burp Suite Navigation Recorder.**
+OptiSigns encrypts the script, including any username and password in it, as soon as it leaves your browser. It is decrypted only on the screen, right before the fields are filled in. For an extra layer of protection, you can also lock it with your own Master Password.
 
-Open **Chrome Browser**.
+---
 
-Go to Chrome Web Store: <https://chrome.google.com/webstore/category/extensions>
+<a name="RecordYourScript"></a>
 
-Search for: "**Burp Suite Navigation Recorder**".
+## Record Your Script
 
-![mceclip0.png](https://support.optisigns.com/hc/article_attachments/1500019933121)
+We use the Burp Suite recorder extension from PortSwigger in this article. Other tools work too, as long as they produce a similar script.
 
-Click on it.
+### Install the Recorder
 
-Then click **Add to Chrome.**
+Open Chrome and go to the [Chrome Web Store](https://chromewebstore.google.com/). Search for PortSwigger's Burp Suite recorder extension, now listed as **Login Recorder for Burp Suite**, and click it in the results.
 
-![mceclip1.png](https://support.optisigns.com/hc/article_attachments/1500019933141)
+![Chrome Web Store search results showing the Burp Suite Navigation Recorder extension](https://support.optisigns.com/hc/article_attachments/1500019933121)
 
-Burp Suite Navigation Recorder is installed
+Click **Add to Chrome**.
 
-![mceclip2.png](https://support.optisigns.com/hc/article_attachments/1500019660122)
+![Burp Suite Navigation Recorder page in the Chrome Web Store with the Add to Chrome button](https://support.optisigns.com/hc/article_attachments/1500019933141)
 
-Click on the **Navigation Recorder Icon.**
+Chrome confirms that the extension has been added, and its icon appears in the toolbar.
 
-Then click **Open Settings** to finish set up.
+![Chrome message confirming Burp Suite Navigation Recorder has been added, with its icon in the toolbar](https://support.optisigns.com/hc/article_attachments/1500019660122)
 
-![mceclip3.png](https://support.optisigns.com/hc/article_attachments/1500019660142)
+Click the recorder icon in the toolbar, then click **Open settings** to finish the setup.
 
-Scroll down and click **"Allow in Incognito".**
+![Recorder pop-up asking to finish setup, with the Open settings button](https://support.optisigns.com/hc/article_attachments/1500019660142)
 
-![mceclip4.png](https://support.optisigns.com/hc/article_attachments/1500019660162)
+Scroll down and turn on **Allow in Incognito**, then close the settings tab.
 
-Close this tab.
+![Chrome extension settings for the recorder with the Allow in Incognito toggle turned on](https://support.optisigns.com/hc/article_attachments/1500019660162)
 
-Now, if you click on the Navigation Recorder icon again, you will have option to Start Recording.
+<a name="RecordYourSignIn"></a>
 
-![mceclip5.png](https://support.optisigns.com/hc/article_attachments/1500019933161)
+### Record Your Sign-In
 
-**2. Record your Script**
+Click the recorder icon again and click **Start recording**. An Incognito window opens.
 
-From the Navigation Recorder extension pop out like in above screenshot, click **Start Recording.**
+![Burp Suite Navigation Recorder pop-up with the Start recording button](https://support.optisigns.com/hc/article_attachments/1500019933161)
 
-It will open an **Chrome Incognito window**.
-You can put in the URL of the website or page you want to start with.
-Then fill out the forms. (such as, entering your username, password and click Login)
+In the Incognito window, enter the URL of the page you want to show on your screens. Fill in the sign-in form, for example your username and password, and click the sign-in button.
 
 |  |
 | --- |
-| **Important Notes to Follow to Reduce Issues Later!** |
-| **Always start with the destination URL** (The URL of the page you want to display). Let the website handle the redirection once you fill out the login information. |
-| **Always click the Login button,** instead of Enter. |
-| **Correctly enter your fields in 1 attempt!** Type slow and carefully. Don't use backspaces or arrows keys to modify. If you mess up, please restart this step from the beginning. |
+| **IMPORTANT** |
+| A few habits prevent most problems later. Always start with the URL of the page you want to display, and let the website redirect you to its sign-in page. Click the **Login** button instead of pressing Enter. Type slowly and get every field right the first time, without Backspace or the arrow keys. If you make a mistake, start the recording again. |
 
-![mceclip6.png](https://support.optisigns.com/hc/article_attachments/1500019660182)
+![Website sign-in page in an Incognito window while the recorder captures the username, password and Login click](https://support.optisigns.com/hc/article_attachments/1500019660182)
 
-You can click around, navigate to certain page, position on page etc.
+After you sign in, you can click around, open a specific page or scroll to the part you want to show. When you're done, click the recorder icon and click **Stop recording**. The Incognito window closes.
 
-Once you are done,  click on the **Navigation Recorder Extension icon** and click **Stop Recording.**
+![Recorder pop-up over the signed-in dashboard with the Stop recording button](https://support.optisigns.com/hc/article_attachments/1500019933181)
 
-This will close the Incognito window that you are working on.
+Back in your normal Chrome window, click the recorder icon and click **Copy to clipboard**. Your script is now ready to paste into OptiSigns.
 
-![mceclip7.png](https://support.optisigns.com/hc/article_attachments/1500019933181)
+![Recorder pop-up showing Recording complete with the Copy to clipboard button](https://support.optisigns.com/hc/article_attachments/1500019660322)
 
-Go back to Chrome, click **Navigation Recorder icon.**
-Click "**Copy to Clipboard**". This will copy your script to clipboard.
-Now you are ready to put in use in OptiSigns.
+### If Your Sign-In Uses 2FA
 
-![mceclip8.png](https://support.optisigns.com/hc/article_attachments/1500019660322)
+If the website asks for a code from an authenticator app, you'll need the 2FA **Secret Key** as well as the script.
 
----
+While you set up the authenticator for the account, click the option to enter a key instead of scanning the QR code. On this example site it is **I Can't Scan the QR Code**.
 
-<a name="2FA"></a>
+![Authenticator setup page with a QR code and the I Can't Scan the QR Code link](https://support.optisigns.com/hc/article_attachments/58224065863059)
 
-## **Record Your Script (2FA Enabled)**
+The site shows the Secret Key. Copy it and keep it for later, then finish the 2FA setup.
 
-If 2FA is enabled on your login, you'll need to obtain a **Secret Key**.
+![Authenticator setup page showing the Secret Key to enter manually](https://support.optisigns.com/hc/article_attachments/58224065863827)
 
-To get this, click the "I Can't Scan the QR Code" button on your authenticator:
-
-![](/attachments/token/xOjvcQdIqA9avnfjpzeOZVRqG/?name=image.png)
-
-It will provide you with a Secret Key:
-
-![](/attachments/token/0MBnE1wGrWf20KsUlRNDpncuK/?name=image.png)
-
-Copy this Secret Key for use later, then finish the 2FA process.
-
-Now, record the script as described in [the above step](#Record).
-
-After this step, you should have:
-
-- 2FA Secret Key
-- 2FA Code
-
-Now you're ready to create a Web Scripting Asset.
+Then record your script as described in [Record Your Sign-In](#RecordYourSignIn). When you finish, you should have the recorded script, the 2FA Secret Key and a 2FA code from your authenticator.
 
 ---
 
-<a name="Create"></a>
+<a name="CreateAWebScriptingAsset"></a>
 
-## **Create Web Scripting Asset in OptiSigns**
+## Create a Web Scripting Asset
 
-Log in to OptiSigns <https://app.optisigns.com/>
+Sign in to [OptiSigns](https://app.optisigns.com/). Click **Files/Assets**, then click **Apps**.
 
-Click **File/Assets**
+![Files/Assets page with the Apps button highlighted](https://support.optisigns.com/hc/article_attachments/58224081339795)
 
-Click **Apps** and select **Web Scripting.**
+Search for **Web Scripting** and click the **Web Scripting** app.
 
-![](https://support.optisigns.com/hc/article_attachments/51710297906323)
+![Add App window searched for Web Scripting, with the Web Scripting app highlighted](https://support.optisigns.com/hc/article_attachments/58224081341331)
 
-Enter the information for your Web Scripting asset:
+Fill in the Web Scripting form.
 
-![](https://support.optisigns.com/hc/article_attachments/51710297909011)
+![Web Scripting form with Name, Master Password, Recorded Script, 2FA and delay fields](https://support.optisigns.com/hc/article_attachments/58224065868435)
 
-- **Name:** Name of your asset your asset list. It will **not** be displayed on your screens.
-- **Master Password:** By default, OptiSigns will encrypt the whole script with OptiSigns private key to protect your script, especially username, password in the script. You can add another protection layer by entering a Master Password. If you enter Master Password here, at each device, you will need to enter that Master Password one time in OptiSigns app so it can decrypt the content.
-- **Recorded Script:** Paste the script recorded by the Navigation Recorder here. You can take notice to the script, it's actually not very complicated, you can make some minor changes if you need to.
-- **Scripts Injection:** Allows you to add specific scripts into your web script.
-- **Block third-party cookies:** Has the web script block third-party cookies.
+- **Name** - The name of the asset in your Files/Assets list. It is not shown on your screens.
+- **Master Password** - Optional. Tick the box to lock the script with a password of your own, on top of OptiSigns' encryption. A password field appears next to the box. If you use one, you'll need to enter it once on each screen, and when you open the asset to edit it.
+- **Recorded Script** - Paste the script you copied from the recorder. The script is easy to read, so you can make small changes to it if you need to.
+- **Scripts Injection** - Optional. JavaScript of your own to run on the page. This field only appears on accounts where script injection is turned on.
+- **Block third-party cookies** - Turn this on to block third-party cookies on the website.
+- **Secret 2FA** - The Secret Key from the 2FA setup. Only needed if your sign-in uses 2FA.
+- **Recorded 2FA Code** - The 2FA code you used while recording. Together with the Secret Key, it lets the asset keep signing in with 2FA.
+- **Delay Execute 2FA JavaScript** - How many seconds to wait before entering the 2FA code. The default is 5, and the minimum is 1.
+- **Delay Execute JavaScript** - How many seconds to wait before running the script on the page. The default is 10, and the minimum is 1.
 
-  ![web scripting app section 2](https://support.optisigns.com/hc/article_attachments/51710297911443)
-- **Secret 2FA:** This is the Secret Key mentioned in the 2FA section. Only needed if your login requires 2FA.
-- **Recorded 2FA Code:** If your login requires 2FA, this is where you input the code you received. Paired with the Secret Key, this keeps your 2FA channel open for this asset to use repeatedly.
-- **Delay Execute 2FA JavaScript:** Delays execution of JavaScript elements on the 2FA element by a set amount of time, measured in seconds.
-- **Delay Executing JavaScript:** Delays execution of JavaScript elements on the page by a set amount of time, measured in seconds.
+![Web Scripting form with the Master Password box ticked and the Enter master password field next to it](https://support.optisigns.com/hc/article_attachments/58224065868947)
 
----
-
-<a name="Using"></a>
-
-## **Deploying Your Web-Scripting Asset on Your Screens**
-
-Once created, the Web Scripting asset can be used in by itself or in Playlists, Schedules, or SplitScreen zones just like any other assets.
-
-If you don't use Master Password, device will use OptiSigns private key to decrypt and execute, so no additional action is needed on the devices.
-
-If you choose to use Master Password and our Zero Knowledge Encryption framework, you will have to enter your Master Password at each device
-
-- This only needs to be done once on each device and can be used to decrypt all Scripting Assets. (Of course, you have to use the same Master Password to encrypt them).
+Click **Save**. Save stays unavailable until both **Name** and **Recorded Script** are filled in.
 
 ---
 
-<a name="SecurityFeatures"></a>
+<a name="ShowItOnYourScreens"></a>
 
-## **Web Scripting Security Features**
+## Show It on Your Screens
 
-When anyone other than the creator of a Web Scripting asset looks at it, it will look like this:
+Once it's saved, your Web Scripting asset works like any other asset. Assign it directly to a screen, or add it to a playlist, a schedule or a Split Screen zone.
 
-![web scripting security other owner](https://support.optisigns.com/hc/article_attachments/51710297912979)
+If you didn't set a Master Password, there's nothing else to do. Your screens decrypt the script with OptiSigns' private key and run it.
 
-Sensitive information will be hidden, and the **Override** button must be hit before the Recorded Script or Injection can be altered. There is no way for any non-owner to actually see what the script says.
+If you set a Master Password, enter it once on each screen that plays the asset. One entry is enough for every Web Scripting asset that uses the same Master Password.
 
-If a **Master Password** is enabled, the owner will have to enter a password before the script is revealed.
+---
 
-**Here's how the encryption flow works:**
+<a name="HowYourScriptIsProtected"></a>
 
-![mceclip12.png](https://support.optisigns.com/hc/article_attachments/1500019937601)
+## How Your Script Is Protected
 
-If you want to add additional security by utilizing a Master Password and our Zero Knowledge Encryption framework you will have to enter your Master Password when:
+When anyone other than the person who created a Web Scripting asset opens it, the sensitive fields are hidden and the form shows **Sensitive fields are hidden. Use Override to replace.** They can't read the script. To change **Recorded Script** or **Scripts Injection**, they have to click **Override** and paste a new one.
 
-- Creating/editing assets
-- One time at each devices, so it will know how to decrypt
+![Web Scripting form opened by another user, with the script fields hidden and Override buttons](https://support.optisigns.com/hc/article_attachments/51710297912979)
 
-Your script is encrypted at your browser, and transfer securely using HTTPS/SSL during transits and stored on our servers.
-It then sends securely to devices, and decrypted at device level right before executing on the target website.
+If the asset uses a Master Password, its creator also has to enter the Master Password before the script is shown.
 
-Congratulations, you have created Web Scripting assets! Now you can automatically log in to gated websites and navigate to pages as needed.
+Your script is encrypted in your browser, travels over HTTPS to OptiSigns' servers and is stored there encrypted. It is then sent securely to your screens and decrypted on the screen right before it runs on the website.
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+![Diagram of the script encrypted in the browser, stored encrypted on OptiSigns servers and decrypted on the player](https://support.optisigns.com/hc/article_attachments/1500019937601)
+
+---
+
+<a name="Troubleshooting"></a>
+
+## Troubleshooting
+
+Here are a few of the more common issues our customers may face when using the Web Scripting app, and how to solve them.
+
+#### The Screen Shows the Sign-In Page Instead of My Page
+
+Record the script again. Start the recording from the URL of the page you want to show, click the **Login** button instead of pressing Enter, and type every field correctly the first time. If the site takes a while to load, raise **Delay Execute JavaScript**.
+
+#### The 2FA Code Is Not Accepted
+
+Check that **Secret 2FA** holds the Secret Key from the site's authenticator setup, not a one-time code, and that **Recorded 2FA Code** holds the code you used while recording. If the 2FA page loads slowly, raise **Delay Execute 2FA JavaScript**.
+
+#### I Can't Click Save
+
+**Name** and **Recorded Script** are required. If you ticked **Master Password**, enter a password too.
+
+#### I Don't See the Scripts Injection Field
+
+Scripts Injection only appears on accounts where it is turned on. Contact our support team if you need it.
+
+#### I Don't See the Web Scripting App
+
+Web Scripting is available on the Pro Plus Plan or higher. Check your plan, or contact our support team.
+
+---
+
+## Contact Support
+
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the Web Scripting app.
+
+---
+
+## Related Articles
+
+- [How to use Secured Dashboard App](https://support.optisigns.com/hc/en-us/articles/19589190970771)
+- [How to Display Content From Websites That Require a Login](https://support.optisigns.com/hc/en-us/articles/360037391854)
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835)
+- [How to Use the Website Screenshot app](https://support.optisigns.com/hc/en-us/articles/10259143299219)
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473)
