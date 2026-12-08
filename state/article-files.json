@@ -5,6 +5,7 @@
     "11116333259283": "setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade.md",
     "12454101966355": "how-to-use-the-musthavemenus-app.md",
     "12498801963027": "show-offline-indicator-feature.md",
+    "13097501958291": "optisigns-iot-sensor-add-on-quick-start.md",
     "13320135306515": "build-integrations-using-the-optisigns-enterprise-app.md",
     "14502378549907": "present-or-share-your-screen-with-optisigns-and-the-aericast-add-on.md",
     "14502723487379": "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing.md",
@@ -59,6 +60,7 @@
     "34087061669523": "amazon-signage-stick.md",
     "34379983350163": "accepted-payment-methods-and-currencies.md",
     "35337746613139": "how-to-create-custom-news-feeds-with-optisync.md",
+    "35577511423635": "optisigns-pro-player-advanced-features.md",
     "35626165056787": "how-to-contact-optisigns-support.md",
     "360016174554": "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks.md",
     "360016247974": "how-to-upload-manage-your-files-assets.md",
@@ -78,6 +80,7 @@
     "360022393473": "how-to-use-the-news-app.md",
     "360023848334": "how-to-use-the-facebook-page-app.md",
     "360024859713": "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns.md",
+    "360025661053": "how-can-i-remove-delete-uploaded-files-or-assets.md",
     "360026559573": "how-to-create-and-use-the-split-screen-app.md",
     "360033693534": "powerpoint-resolution-size-for-use-with-digital-signage.md",
     "360034379293": "windows.md",
@@ -174,6 +177,7 @@
     "57730354923923": "billing-purchase-orders-invoices-and-tax-exemption.md",
     "57946980891027": "optisigns-meeting-viewer-for-zoom.md",
     "58092679349907": "how-to-use-the-25live-app.md",
+    "58353855836307": "how-to-use-trash-to-restore-deleted-content.md",
     "6091289267475": "how-to-use-the-matterport-app.md",
     "6604468198291": "how-to-use-the-cap-alert-app.md",
     "8098889840531": "how-to-use-rtsp-streams-on-optisigns-devices.md",
@@ -181,5 +185,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-07T09:55:45Z"
+  "updated_at": "2026-12-08T11:55:15Z"
 }
