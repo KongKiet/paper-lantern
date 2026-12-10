@@ -14,6 +14,7 @@
     "1500000485202": "custom-branding-settings-and-branded-portals.md",
     "1500000493782": "billing-changing-plans-or-screen-counts.md",
     "1500001985341": "how-to-use-the-local-folder-app-in-optisigns.md",
+    "1500002042241": "how-to-use-hdmi-other-video-input-sources-in-with-optisigns.md",
     "1500002233221": "how-to-use-the-asana-app.md",
     "1500003244381": "about-the-onhold-devices-folder.md",
     "1500004699122": "android-tv-chromecast.md",
@@ -71,6 +72,7 @@
     "360016374813": "set-up-add-or-unpair-a-screen.md",
     "360016375573": "how-to-use-published-google-slides-with-optisigns-old-way.md",
     "360016375793": "can-i-have-my-invoices-receipts-sent-to-a-different-email-address.md",
+    "360016376793": "what-happen-if-internet-connection-is-lost.md",
     "360016382473": "how-to-use-the-website-app-and-display-urls-on-optisigns.md",
     "360016388733": "how-to-use-the-instagram-app.md",
     "360016981853": "creating-and-using-schedules-with-optisigns.md",
@@ -102,6 +104,7 @@
     "360041570153": "screen-calibration-fix-content-bleeding-off-the-screen.md",
     "360041587014": "how-to-change-your-billing-information-view-billing-history-and-download-receipt.md",
     "360041638433": "how-to-use-the-countdown-app.md",
+    "360042143333": "roku-release-notes-limitation.md",
     "360042736794": "how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
     "360043621953": "how-to-create-and-use-nested-playlists.md",
     "360046859534": "how-to-use-the-twitch-app.md",
@@ -185,5 +188,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-09T12:55:12Z"
+  "updated_at": "2026-12-10T15:26:56Z"
 }
