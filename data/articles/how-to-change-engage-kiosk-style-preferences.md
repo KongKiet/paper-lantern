@@ -6,7 +6,7 @@ Article ID: 28115946505107
 
 Locale: en-us
 
-Updated at: 2026-11-16T19:20:08Z
+Updated at: 2026-12-15T17:46:25Z
 
 ---
 
@@ -35,6 +35,16 @@ You can adjust these settings by:
 - **Default Opacity:** Adjust the transparency of the navigation bar for subtle or bold visibility.
 
 Click **Save Changes**.
+
+---
+
+## Related Articles
+
+- [Engage Plan - FAQs](https://support.optisigns.com/hc/en-us/articles/23565267463315?ref=related)
+- [How to Design Kiosk Apps Using Kiosk Designer Pro](https://support.optisigns.com/hc/en-us/articles/15313086319763?ref=related)
+- [Getting Started with Touch Screen Kiosks](https://support.optisigns.com/hc/en-us/articles/31449657955347?ref=related)
+- [Kiosk Setup Hub](https://support.optisigns.com/hc/en-us/articles/44650391786131?ref=related)
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related)
 
 ---
 

@@ -26,6 +26,7 @@
     "1500006130902": "how-to-use-the-live-tv-with-ads-app.md",
     "1500009042742": "fireos-tvs-amazon-insigna-toshiba-tcl.md",
     "1500009343862": "how-to-use-the-taggbox-display-app.md",
+    "1500009382101": "install-update-optisigns-player-on-rpi-via-script.md",
     "1500012522362": "how-to-use-the-web-scripting-app.md",
     "15268811715347": "cannot-find-the-optisigns-app-on-your-samsung-smart-tv.md",
     "15808407287315": "preventing-the-optisigns-app-from-turning-on-your-screen.md",
@@ -36,12 +37,14 @@
     "19171222981523": "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns.md",
     "19589190970771": "how-to-use-secured-dashboard-app.md",
     "20062273670163": "how-to-control-and-schedule-playlist-items.md",
+    "20428606424723": "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md",
     "20879903340947": "how-to-use-content-tags-in-the-playlist.md",
     "21449362442003": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md",
     "22875592994195": "how-to-integrate-api-and-publish-api-data-via-optisync.md",
     "23030445716883": "how-to-setup-aericast-meet-wireless-video-conferencing.md",
     "23565267463315": "engage-plan-faqs.md",
     "23566927217939": "how-to-use-check-in-app-with-sms-follow-up.md",
+    "25127398699667": "how-to-add-a-qr-code-in-designs-using-optisigns-designer.md",
     "25273043501587": "how-to-lockdown-ipad-single-app-with-guided-accessibility.md",
     "25607930101907": "how-to-get-the-most-out-of-your-digital-signs.md",
     "27267311796243": "optistick.md",
@@ -111,6 +114,7 @@
     "360042143333": "roku-release-notes-limitation.md",
     "360042736794": "how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
     "360043621953": "how-to-create-and-use-nested-playlists.md",
+    "360044614514": "there-s-no-sounds-output-for-my-raspberry-pi.md",
     "360046859534": "how-to-use-the-twitch-app.md",
     "360047275934": "whitelist-optisigns-ip-addresses-ports.md",
     "360048914673": "edit-screen-what-does-each-option-do.md",
@@ -128,6 +132,7 @@
     "360055486554": "remotely-control-and-command-optisigns-devices.md",
     "360056086653": "how-to-change-time-zone-on-your-fire-stick-device.md",
     "360056977214": "how-to-use-google-sheets-with-optisigns.md",
+    "360058259834": "audience-intelligence-ai-camera-faqs.md",
     "360058936513": "advanced-proof-of-play-or-playback-report.md",
     "360060284174": "how-to-use-youtube-live-schedule-with-optisigns.md",
     "360060919453": "how-to-use-the-zendesk-app.md",
@@ -138,6 +143,7 @@
     "40147900639891": "optistick-troubleshooting-guide.md",
     "40671590645651": "how-to-play-licensed-background-music-on-digital-signs-with-optisound.md",
     "40736654972563": "optisigns-pro-promax-player-troubleshooting-guide.md",
+    "42313875427859": "brand-kit-and-enforcing-brand-guidelines.md",
     "42436941395475": "widgets-in-designer.md",
     "4403015887763": "how-to-moderate-your-social-media-feeds.md",
     "4403267825171": "how-to-use-the-social-mix-app.md",
@@ -192,5 +198,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-14T15:48:35Z"
+  "updated_at": "2026-12-15T20:25:05Z"
 }
