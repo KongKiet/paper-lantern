@@ -1,6 +1,7 @@
 {
   "version": 1,
   "files": {
+    "10259143299219": "how-to-use-the-website-screenshot-app.md",
     "11032964830227": "how-to-use-the-monday-com-app.md",
     "11116333259283": "setting-up-your-samsung-smart-signage-platform-sssp-commercial-grade.md",
     "11784310183571": "how-to-use-the-waitwhile-app.md",
@@ -37,6 +38,7 @@
     "19171222981523": "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns.md",
     "19589190970771": "how-to-use-secured-dashboard-app.md",
     "20062273670163": "how-to-control-and-schedule-playlist-items.md",
+    "20153471319187": "external-storage-on-optisigns-devices.md",
     "20428606424723": "how-to-use-coordinate-based-positioning-and-sizing-of-elements-in-optisigns-desi.md",
     "20879903340947": "how-to-use-content-tags-in-the-playlist.md",
     "21449362442003": "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script.md",
@@ -118,9 +120,11 @@
     "360046859534": "how-to-use-the-twitch-app.md",
     "360047275934": "whitelist-optisigns-ip-addresses-ports.md",
     "360048914673": "edit-screen-what-does-each-option-do.md",
+    "360049156234": "how-to-use-the-currency-exchange-app.md",
     "360049159814": "how-to-use-the-walls-io-app.md",
     "360049518313": "how-to-use-the-google-drive-app.md",
     "360049875794": "how-to-use-the-follow-us-app.md",
+    "360049919933": "how-to-use-the-crypto-index-crypto-exchange-app.md",
     "360050244454": "how-to-use-the-trello-app.md",
     "360050665253": "how-to-use-the-onedrive-app.md",
     "360050665413": "how-to-use-the-dropbox-app.md",
@@ -131,6 +135,7 @@
     "360052827713": "how-to-use-the-flash-message-app.md",
     "360055486554": "remotely-control-and-command-optisigns-devices.md",
     "360056086653": "how-to-change-time-zone-on-your-fire-stick-device.md",
+    "360056356414": "how-to-use-scrolling-website-app.md",
     "360056977214": "how-to-use-google-sheets-with-optisigns.md",
     "360058259834": "audience-intelligence-ai-camera-faqs.md",
     "360058936513": "advanced-proof-of-play-or-playback-report.md",
@@ -198,5 +203,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-15T20:25:05Z"
+  "updated_at": "2026-12-16T12:32:39Z"
 }
