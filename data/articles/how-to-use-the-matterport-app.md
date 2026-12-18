@@ -6,7 +6,7 @@ Article ID: 6091289267475
 
 Locale: en-us
 
-Updated at: 2026-10-13T20:37:01Z
+Updated at: 2026-12-17T20:43:26Z
 
 ---
 
@@ -93,3 +93,12 @@ The **Select Asset** window will open. Search for your Matterport app, click it,
 Back in **Edit Screen**, hit **Save**. Your Matterport tour will now display on your screen.
 
 Your Matterport app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+---
+
+## Related Articles
+
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
+- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
+- [Assign content to your screens](https://support.optisigns.com/hc/en-us/articles/360016375153?ref=related)
