@@ -126,6 +126,7 @@
     "360042736794": "how-to-set-an-asset-to-live-or-expire-at-specific-time.md",
     "360043621953": "how-to-create-and-use-nested-playlists.md",
     "360044614514": "there-s-no-sounds-output-for-my-raspberry-pi.md",
+    "360046356113": "advanced-security-managing-user-roles.md",
     "360046859534": "how-to-use-the-twitch-app.md",
     "360047275934": "whitelist-optisigns-ip-addresses-ports.md",
     "360048914673": "edit-screen-what-does-each-option-do.md",
@@ -225,5 +226,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-18T06:44:31Z"
+  "updated_at": "2026-12-19T06:27:28Z"
 }
