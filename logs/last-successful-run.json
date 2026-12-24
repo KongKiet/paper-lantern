@@ -1,9 +1,9 @@
 {
   "command": "run",
   "status": "success",
-  "started_at": "2026-12-23T07:22:13Z",
-  "finished_at": "2026-12-23T07:22:25Z",
-  "elapsed_seconds": 12.2,
+  "started_at": "2026-12-24T07:30:04Z",
+  "finished_at": "2026-12-24T07:30:15Z",
+  "elapsed_seconds": 11.1,
   "scope": {
     "source": "https://support.optisigns.com/api/v2/help_center/en-us/articles.json",
     "locale": "en-us",
@@ -30,6 +30,22 @@
   "discovery_error": null,
   "articles": [
     {
+      "article_id": "360047275934",
+      "title": "Whitelist OptiSigns IP Addresses & Ports",
+      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
+      "updated_at": "2026-12-23T17:50:27Z",
+      "source": "zendesk-api",
+      "required": false,
+      "markdown_path": "data/articles/whitelist-optisigns-ip-addresses-ports.md",
+      "content_sha256": "7eb7a27a400d9a156cc8f059a491e6be594205be2bd38b4d0cee4edf7403f431",
+      "delta": "changed",
+      "scrape_status": "scraped",
+      "upload": "updated",
+      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-b2mbjybxzyr1",
+      "replaced_document": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-3sw6xpzcm7kr",
+      "error": null
+    },
+    {
       "article_id": "28295074995859",
       "title": "How to Manage and Edit Your Playlist Settings",
       "canonical_url": "https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings",
@@ -38,11 +54,11 @@
       "required": false,
       "markdown_path": "data/articles/how-to-manage-and-edit-your-playlist-settings.md",
       "content_sha256": "7958c20a9f544583aa379b1d1e2d58ba076e17d22786d6a708398c1d7a68c450",
-      "delta": "changed",
+      "delta": "unchanged",
       "scrape_status": "scraped",
-      "upload": "updated",
+      "upload": "skipped",
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtomanageandedityourplayl-v32sphoqzmiu",
-      "replaced_document": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtomanageandedityourplayl-ud03pov8smo2",
+      "replaced_document": null,
       "error": null
     },
     {
@@ -474,22 +490,6 @@
       "scrape_status": "scraped",
       "upload": "skipped",
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtogetthelistofplaylistsw-j2ve0iqwgqg0",
-      "replaced_document": null,
-      "error": null
-    },
-    {
-      "article_id": "4408052029587",
-      "title": "How to Use Weather Apps Based on Device Location",
-      "canonical_url": "https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-Use-Weather-Apps-Based-on-Device-Location",
-      "updated_at": "2026-12-17T20:43:24Z",
-      "source": "zendesk-api",
-      "required": false,
-      "markdown_path": "data/articles/how-to-use-weather-apps-based-on-device-location.md",
-      "content_sha256": "a508d5256465bc634ece419e62f681c6a868f826751ae6db9de52bb3ed48f083",
-      "delta": "unchanged",
-      "scrape_status": "scraped",
-      "upload": "skipped",
-      "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/howtouseweatherappsbasedond-lpxdhg6xmsa0",
       "replaced_document": null,
       "error": null
     },
