@@ -1,9 +1,9 @@
 {
   "command": "run",
   "status": "success",
-  "started_at": "2026-12-24T07:30:04Z",
-  "finished_at": "2026-12-24T07:30:15Z",
-  "elapsed_seconds": 11.1,
+  "started_at": "2026-12-25T07:44:44Z",
+  "finished_at": "2026-12-25T07:44:51Z",
+  "elapsed_seconds": 7.2,
   "scope": {
     "source": "https://support.optisigns.com/api/v2/help_center/en-us/articles.json",
     "locale": "en-us",
@@ -19,8 +19,8 @@
     "selected": 30,
     "scraped": 30,
     "added": 0,
-    "updated": 1,
-    "skipped": 29,
+    "updated": 0,
+    "skipped": 30,
     "failed": 0,
     "selected_documents_confirmed_active": 30,
     "rejected_candidates": 0,
@@ -38,11 +38,11 @@
       "required": false,
       "markdown_path": "data/articles/whitelist-optisigns-ip-addresses-ports.md",
       "content_sha256": "7eb7a27a400d9a156cc8f059a491e6be594205be2bd38b4d0cee4edf7403f431",
-      "delta": "changed",
+      "delta": "unchanged",
       "scrape_status": "scraped",
-      "upload": "updated",
+      "upload": "skipped",
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-b2mbjybxzyr1",
-      "replaced_document": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/whitelistoptisignsipaddress-3sw6xpzcm7kr",
+      "replaced_document": null,
       "error": null
     },
     {
