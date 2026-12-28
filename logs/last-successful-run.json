@@ -1,9 +1,9 @@
 {
   "command": "run",
   "status": "success",
-  "started_at": "2026-12-27T07:23:28Z",
-  "finished_at": "2026-12-27T07:23:33Z",
-  "elapsed_seconds": 4.8,
+  "started_at": "2026-12-28T08:19:07Z",
+  "finished_at": "2026-12-28T08:19:13Z",
+  "elapsed_seconds": 6.4,
   "scope": {
     "source": "https://support.optisigns.com/api/v2/help_center/en-us/articles.json",
     "locale": "en-us",
