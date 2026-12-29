@@ -57,6 +57,7 @@
     "25607930101907": "how-to-get-the-most-out-of-your-digital-signs.md",
     "27267311796243": "optistick.md",
     "27356288211859": "how-to-use-icloud-calendar-with-optisigns.md",
+    "27458261258387": "move-screens-or-devices-from-one-account-to-another.md",
     "27463953562899": "amazon-tv-firestick-troubleshooting-guide.md",
     "27690296225555": "ai-camera-app-quick-start.md",
     "28026588373139": "how-to-fix-the-scaling-issue-on-optisigns-android-devices.md",
@@ -146,6 +147,7 @@
     "360052827713": "how-to-use-the-flash-message-app.md",
     "360055486554": "remotely-control-and-command-optisigns-devices.md",
     "360056086653": "how-to-change-time-zone-on-your-fire-stick-device.md",
+    "360056090593": "optisigns-side-menu-options.md",
     "360056356414": "how-to-use-scrolling-website-app.md",
     "360056655633": "how-to-change-time-zone-on-your-raspberry-pi-device.md",
     "360056977214": "how-to-use-google-sheets-with-optisigns.md",
@@ -187,6 +189,8 @@
     "4414496579475": "lg-webos-signage-commercial-grade.md",
     "4414539282067": "displaying-sharepoint-sites-on-optisigns.md",
     "4414553099667": "graphql-api-tutorial-pair-and-assign-content-to-screen.md",
+    "4414563797139": "generate-manage-an-optisigns-api-key.md",
+    "4414563863827": "get-started-with-optisigns-api.md",
     "4414564078995": "error-handling.md",
     "4416542923667": "how-to-perform-mass-provisioning-with-optisigns.md",
     "4417940565139": "how-to-display-microsoft-teams-chat-on-optisigns.md",
@@ -216,6 +220,10 @@
     "57946980891027": "optisigns-meeting-viewer-for-zoom.md",
     "58092679349907": "how-to-use-the-25live-app.md",
     "58353855836307": "how-to-use-trash-to-restore-deleted-content.md",
+    "59039625496211": "forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "59043693139603": "optisigns-plans-and-pricing.md",
+    "59043702015891": "get-a-new-pairing-code-for-your-screen.md",
+    "59043718910611": "mute-a-screen-or-change-its-volume.md",
     "6091289267475": "how-to-use-the-matterport-app.md",
     "6604468198291": "how-to-use-the-cap-alert-app.md",
     "7592123111699": "host-your-html-js-or-create-your-own-web-app-with-hosted-website.md",
@@ -226,5 +234,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-28T08:19:08Z"
+  "updated_at": "2026-12-29T08:26:25Z"
 }
