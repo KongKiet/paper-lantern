@@ -40,6 +40,7 @@
     "17639078588691": "cancel-pause-or-downgrade-your-subscription.md",
     "18381542133779": "how-to-configure-multi-factor-authentication-with-your-optisigns-account.md",
     "18823504383891": "optisigns-getting-started-guide.md",
+    "18988049363859": "push-contents-to-your-screens.md",
     "19171222981523": "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns.md",
     "19589190970771": "how-to-use-secured-dashboard-app.md",
     "20062273670163": "how-to-control-and-schedule-playlist-items.md",
@@ -224,6 +225,7 @@
     "59043693139603": "optisigns-plans-and-pricing.md",
     "59043702015891": "get-a-new-pairing-code-for-your-screen.md",
     "59043718910611": "mute-a-screen-or-change-its-volume.md",
+    "59128338772755": "content-approval-with-revue.md",
     "6091289267475": "how-to-use-the-matterport-app.md",
     "6604468198291": "how-to-use-the-cap-alert-app.md",
     "7592123111699": "host-your-html-js-or-create-your-own-web-app-with-hosted-website.md",
@@ -234,5 +236,5 @@
     "9169378546195": "data-residency-and-optisigns.md",
     "9392587446675": "how-to-use-airtable-with-optisigns.md"
   },
-  "updated_at": "2026-12-30T08:00:35Z"
+  "updated_at": "2026-12-31T08:00:34Z"
 }
