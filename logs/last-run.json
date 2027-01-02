@@ -1,9 +1,9 @@
 {
   "command": "run",
   "status": "success",
-  "started_at": "2027-01-01T08:32:27Z",
-  "finished_at": "2027-01-01T08:32:38Z",
-  "elapsed_seconds": 11.2,
+  "started_at": "2027-01-02T07:50:33Z",
+  "finished_at": "2027-01-02T07:50:39Z",
+  "elapsed_seconds": 6.2,
   "scope": {
     "source": "https://support.optisigns.com/api/v2/help_center/en-us/articles.json",
     "locale": "en-us",
@@ -19,8 +19,8 @@
     "selected": 30,
     "scraped": 30,
     "added": 0,
-    "updated": 1,
-    "skipped": 29,
+    "updated": 0,
+    "skipped": 30,
     "failed": 0,
     "selected_documents_confirmed_active": 30,
     "rejected_candidates": 0,
@@ -38,11 +38,11 @@
       "required": false,
       "markdown_path": "data/articles/remotely-control-and-command-optisigns-devices.md",
       "content_sha256": "8764a957bc39683ff4a9cc3755e36ae85106e3ac243f1b3fa4e7f046d2400f51",
-      "delta": "changed",
+      "delta": "unchanged",
       "scrape_status": "scraped",
-      "upload": "updated",
+      "upload": "skipped",
       "document_name": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/remotelycontrolandcommandop-g329bjxo5ha7",
-      "replaced_document": "fileSearchStores/paperlanternoptisigns-sqsdd5vpeno6/documents/remotelycontrolandcommandop-6yznu7azu4mm",
+      "replaced_document": null,
       "error": null
     },
     {
